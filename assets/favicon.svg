@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="7" fill="#B4372A"/>
+  <rect x="5" y="5" width="54" height="54" rx="3" fill="none" stroke="#F9F1E1" stroke-opacity=".42" stroke-width="1.4"/>
+  <text x="32" y="45" text-anchor="middle" font-family="SimSun, 'Microsoft YaHei', serif" font-size="40" fill="#F9F1E1">年</text>
+</svg>
